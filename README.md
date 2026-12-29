@@ -1,4 +1,5 @@
-👋 Hi! I'm EDMAR ONDEVILLA, a Information Technology with a passion for Website Design & Web Developer
+👋 Hi! I'm EDMAR ONDEVILLA, a Information Technology with a passion for Website Design
+
 
 📚 Learning:
 - Java, PHP , and Python
